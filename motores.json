@@ -1,0 +1,1 @@
+{"version":1,"tema":{"titulo":"VICE","subtitulo":"","color":"#FF46AA","color2":"#963CE6"},"botones":[{"id":"nvidia","nombre":"NVIDIA","color":"#76B900","tipo":"integrado","boton":"NVIDIA"},{"id":"amd","nombre":"AMD","color":"#ED1C24","tipo":"integrado","boton":"AMD"},{"id":"whiplash","nombre":"WHIPLASH","color":"#FF8C00","tipo":"integrado","boton":"WHIPLASH"}]}
