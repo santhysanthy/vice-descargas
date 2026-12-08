@@ -109,7 +109,7 @@
       "descripcion": "Solo versiones larp. F5: coches, ropa, teletransporte, noclip (F11)...",
       "destino": "motor",
       "activo": true,
-      "url": "https://api.github.com/repos/ACDevkit/Kerosene/releases/assets/847786512",
+      "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.9.2-alpha/Kerosene-0.9.2-alpha-larp.zip",
       "sha": "35d5cd041bb3907b96e83989be2d07f9dcdceede6ab087bb013fa14ecf42ffc5",
       "tam": 1992223,
       "fecha": "2026-12-07T00:00:00Z"
