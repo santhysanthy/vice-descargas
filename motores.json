@@ -156,6 +156,13 @@
      "clave": "trainer_vk",
      "valor": "0x72",
      "si": "0x73"
+    },
+    {
+     "archivo": "M0ModMenu/M0Config.ini",
+     "seccion": "UI",
+     "clave": "waypoint_vk",
+     "valor": "0x22",
+     "si": "0x75"
     }
    ]
   },
