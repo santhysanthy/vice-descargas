@@ -26,7 +26,8 @@
   "accesoNombre": "",
   "jugarNombre": "Jugar {titulo} {boton}",
   "aviso": "Con F7 cambias de tercera a primera persona  ·  ¿Te sale un nombre con HP encima de un personaje? Pulsa F8 para quitarlo",
-  "avisoColor": "#FFC83C"
+  "avisoColor": "#FFC83C",
+  "partidasBuzon": "59aa4a27e84a398fcd3dbf8723a5aab8"
  },
  "botones": [
   {
