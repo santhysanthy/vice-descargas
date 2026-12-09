@@ -25,7 +25,7 @@
   "config": {
     "accesoNombre": "",
     "jugarNombre": "Jugar {titulo} {boton}",
-    "aviso": "Con F7 cambias de tercera a primera persona  ·  ¿Te sale un nombre con HP encima de un personaje? Pulsa F8 para quitarlo  ·  Progreso del port: https://buildwatch.online  ·  https://portwatch-vi.xyz",
+    "aviso": "Con F7 cambias de tercera a primera persona  ·  ¿Te sale un nombre con HP encima de un personaje? Pulsa F8 para quitarlo\n**Progreso del port:** https://buildwatch.online  ·  https://portwatch-vi.xyz",
     "avisoColor": "#FFC83C",
     "partidasBuzon": "59aa4a27e84a398fcd3dbf8723a5aab8"
   },
