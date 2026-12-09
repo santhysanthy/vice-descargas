@@ -1,8 +1,12 @@
 name: partidas
-# Partidas publicadas desde el launcher (incidencias "[partida] ..."). Ver .github/partidas.py.
+# Partidas publicadas desde el launcher: el buzon (comentarios en un gist, cada 5 minutos) e incidencias
+# "[partida] ...". Ver .github/partidas.py.
 on:
   issues:
     types: [opened, labeled, unlabeled]
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
 permissions:
   contents: write
   issues: write
@@ -11,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   partida:
-    if: startsWith(github.event.issue.title, '[partida]')
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, '[partida]')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
