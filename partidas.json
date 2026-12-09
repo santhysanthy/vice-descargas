@@ -1,0 +1,19 @@
+{
+ "partidas": [
+  {
+   "id": "oficial-pausa-cafe",
+   "issue": null,
+   "mision": "Pausa para el café",
+   "pct": 35,
+   "fecha": "2026-12-09T16:33:51Z",
+   "auto": false,
+   "autor": "Proyecto Vice",
+   "oficial": true,
+   "slot": "SARC0010",
+   "zip": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/partida-pausa-cafe-20261209164408.zip",
+   "sha": "6e67b0c365f642d60d3c882e37fb516a4d4cffc3785a175ea8baf736f0a0ac9b",
+   "tam": 420927,
+   "foto": null
+  }
+ ]
+}
