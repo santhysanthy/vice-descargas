@@ -132,7 +132,16 @@
       "acceso": "VODKA",
       "descripcion": "Fork de larp por skuza: solo NVIDIA RTX, DLSS + generación de fotogramas (también RTX 20/30/40), ultrawide",
       "icono": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/icono-497c6cc5f1365f3b.ico",
-      "iconoSha": "497c6cc5f1365f3b155ea06f1c69df0f98e016584e4838d764b4dbf36c61f92d"
+      "iconoSha": "497c6cc5f1365f3b155ea06f1c69df0f98e016584e4838d764b4dbf36c61f92d",
+      "parches": [
+        {
+          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/857495256",
+          "sha": "802e4b9b06d8a5d76bd0dd6e0c3922d657945f5cd8580713c2ff5853b139c065",
+          "tam": 862162,
+          "fecha": "2026-12-09T22:13:00Z",
+          "archivo": "motor-vodka-act-20261209221300.zip"
+        }
+      ]
     }
   ],
   "mods": [
