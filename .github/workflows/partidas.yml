@@ -1,0 +1,26 @@
+name: partidas
+# Partidas publicadas desde el launcher (incidencias "[partida] ..."). Ver .github/partidas.py.
+on:
+  issues:
+    types: [opened, labeled, unlabeled]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: partidas
+  cancel-in-progress: false
+jobs:
+  partida:
+    if: startsWith(github.event.issue.title, '[partida]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/partidas.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Revisar y apuntar la partida
+        run: python3 .github/partidas.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
