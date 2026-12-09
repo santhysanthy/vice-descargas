@@ -6,6 +6,9 @@
 # y la foto a la release "partidas" y la apunta en partidas.json. Despues comenta, cierra y bloquea la incidencia.
 # Solo el dueno del repositorio puede moderar: etiqueta "oculta" (se oculta; al quitarla vuelve) y "borrar" (se
 # quita de la lista y se borran sus archivos). Nada de la incidencia pasa por el shell: todo se lee aqui del evento.
+# Buzon (2.19.62): con solo el permiso de gists el jugador no puede abrir incidencias, asi que el launcher deja un
+# comentario con {"gist": "<id>"} en un gist publico del dueno (motores.json config.partidasBuzon). Cada 5 minutos
+# esta tarea lee los comentarios nuevos (partidas.json "buzon_hechos" guarda los ya vistos) y hace lo mismo.
 import base64, datetime, hashlib, io, json, os, re, struct, sys, time, urllib.error, urllib.request, zipfile
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
@@ -124,7 +127,7 @@ def borrar_asset(name):
             req("DELETE", API + "/repos/" + REPO + "/releases/assets/" + str(a["id"]))
 
 
-def lista(cambio, msg):
+def lista(cambio, msg, todo=False):
     url = API + "/repos/" + REPO + "/contents/partidas.json"
     for intento in range(5):
         sha = None
@@ -137,7 +140,7 @@ def lista(cambio, msg):
                 raise
             d = {"partidas": []}
         d.setdefault("partidas", [])
-        cambio(d["partidas"])
+        cambio(d if todo else d["partidas"])
         body = {"message": msg, "content": base64.b64encode(json.dumps(d, ensure_ascii=False, indent=1).encode("utf-8")).decode()}
         if sha:
             body["sha"] = sha
@@ -162,13 +165,16 @@ def cerrar(n, ok):
         pass
 
 
-def publicar(issue):
-    n = issue["number"]
-    autor = issue["user"]["login"]
-    m = re.search(r'"gist"\s*:\s*"([0-9a-f]{20,40})"', issue.get("body") or "")
+def gist_de(texto):
+    m = re.search(r'"gist"\s*:\s*"([0-9a-f]{20,40})"', texto or "")
     if not m:
         raise ValueError("no encuentro el gist de la partida")
-    g = req("GET", API + "/gists/" + m.group(1))
+    return m.group(1)
+
+
+def preparar(nombre, autor, gid):
+    """Comprueba el gist del jugador y sube la partida y la foto. Devuelve la entrada de partidas.json (sin id)."""
+    g = req("GET", API + "/gists/" + gid)
     if (g.get("owner") or {}).get("login", "").lower() != autor.lower():
         raise ValueError("el gist no es de quien publica")
     files = g.get("files") or {}
@@ -183,11 +189,20 @@ def publicar(issue):
         if fb[:3] == b"\xff\xd8\xff" and len(fb) <= MAXFOTO:
             foto = fb
     rel = release()
-    zurl = subir(rel, "partida-%d.zip" % n, zb, "application/zip")
-    furl = subir(rel, "foto-%d.jpg" % n, foto, "image/jpeg") if foto else None
-    e = {"id": "p%d" % n, "issue": n, "mision": mision, "pct": pct, "fecha": fecha, "auto": auto, "autor": autor,
-         "slot": slot, "zip": zurl, "sha": hashlib.sha256(zb).hexdigest(), "tam": len(zb), "foto": furl,
-         "publicada": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    zurl = subir(rel, "partida-%s.zip" % nombre, zb, "application/zip")
+    furl = subir(rel, "foto-%s.jpg" % nombre, foto, "image/jpeg") if foto else None
+    return {"mision": mision, "pct": pct, "fecha": fecha, "auto": auto, "autor": autor,
+            "slot": slot, "zip": zurl, "sha": hashlib.sha256(zb).hexdigest(), "tam": len(zb), "foto": furl,
+            "publicada": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+
+
+def publicar(issue):
+    n = issue["number"]
+    autor = issue["user"]["login"]
+    e = preparar(str(n), autor, gist_de(issue.get("body")))
+    e["id"] = "p%d" % n
+    e["issue"] = n
+    mision, pct = e["mision"], e["pct"]
 
     def poner(l):
         l[:] = [x for x in l if x.get("id") != e["id"]]
@@ -217,7 +232,72 @@ def moderar(ev):
         borrar_asset("foto-%d.jpg" % n)
 
 
+def buzon_id():
+    try:
+        c = req("GET", API + "/repos/" + REPO + "/contents/motores.json")
+        cfg = json.loads(base64.b64decode(c["content"]).decode("utf-8")).get("config") or {}
+        b = str(cfg.get("partidasBuzon") or "")
+        return b if re.match(r"^[0-9a-f]{20,40}$", b) else None
+    except Exception as ex:
+        print("sin motores.json:", repr(ex))
+        return None
+
+
+def comentarios(bid):
+    out, page = [], 1
+    while page <= 20:
+        url = API + "/gists/" + bid + "/comments?per_page=100&page=%d" % page
+        try:
+            r = req("GET", url)
+        except urllib.error.HTTPError as e:
+            if e.code not in (401, 403):
+                raise
+            r = req("GET", url, auth=False)
+        if not r:
+            break
+        out.extend(r)
+        if len(r) < 100:
+            break
+        page += 1
+    return out
+
+
+def buzon():
+    bid = buzon_id()
+    if not bid:
+        print("sin buzon configurado")
+        return
+    cur = req("GET", API + "/repos/" + REPO + "/contents/partidas.json")
+    hechos = set(str(x) for x in (json.loads(base64.b64decode(cur["content"]).decode("utf-8")).get("buzon_hechos") or []))
+    nuevos = [c for c in comentarios(bid) if str(c.get("id")) not in hechos][:20]
+    for c in nuevos:
+        cid = str(c["id"])
+        autor = (c.get("user") or {}).get("login") or ""
+        e = None
+        try:
+            if not autor:
+                raise ValueError("comentario sin autor")
+            e = preparar("b" + cid, autor, gist_de(c.get("body")))
+            e["id"] = "b" + cid
+            e["comentario"] = int(cid)
+            print("publicada:", e["mision"], e["pct"], autor)
+        except Exception as ex:
+            print("rechazada", cid, autor, repr(ex))
+
+        def f(d, e=e, cid=cid):
+            if e is not None:
+                d["partidas"][:] = [x for x in d["partidas"] if x.get("id") != e["id"]]
+                d["partidas"].append(e)
+            h = [str(x) for x in (d.get("buzon_hechos") or []) if str(x) != cid]
+            h.append(cid)
+            d["buzon_hechos"] = h[-5000:]
+        lista(f, ("Partida %s: %s (%d %%) de %s" % (e["id"], e["mision"], e["pct"], autor)) if e else ("Buzon: comentario %s rechazado" % cid), todo=True)
+
+
 def main():
+    if os.environ.get("GITHUB_EVENT_NAME") in ("schedule", "workflow_dispatch"):
+        buzon()
+        return
     ev = json.load(open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8"))
     issue = ev.get("issue") or {}
     if not (issue.get("title") or "").startswith("[partida]"):
