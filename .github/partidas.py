@@ -174,7 +174,13 @@ def gist_de(texto):
 
 def preparar(nombre, autor, gid):
     """Comprueba el gist del jugador y sube la partida y la foto. Devuelve la entrada de partidas.json (sin id)."""
-    g = req("GET", API + "/gists/" + gid)
+    try:
+        g = req("GET", API + "/gists/" + gid)
+    except urllib.error.HTTPError as e:
+        # El token de Actions no puede leer gists (403): los gists publicos se leen sin token.
+        if e.code not in (401, 403):
+            raise
+        g = req("GET", API + "/gists/" + gid, auth=False)
     if (g.get("owner") or {}).get("login", "").lower() != autor.lower():
         raise ValueError("el gist no es de quien publica")
     files = g.get("files") or {}
@@ -268,7 +274,11 @@ def buzon():
         print("sin buzon configurado")
         return
     cur = req("GET", API + "/repos/" + REPO + "/contents/partidas.json")
-    hechos = set(str(x) for x in (json.loads(base64.b64decode(cur["content"]).decode("utf-8")).get("buzon_hechos") or []))
+    dat = json.loads(base64.b64decode(cur["content"]).decode("utf-8"))
+    hechos = set(str(x) for x in (dat.get("buzon_hechos") or []))
+    # Boton del Admin (REINTENTAR=1): vuelve a mirar todas las que no estan en la lista (p. ej. las rechazadas por un fallo).
+    if os.environ.get("REINTENTAR") == "1":
+        hechos = set(str(x.get("comentario")) for x in dat.get("partidas", []) if x.get("comentario"))
     nuevos = [c for c in comentarios(bid) if str(c.get("id")) not in hechos][:20]
     for c in nuevos:
         cid = str(c["id"])
