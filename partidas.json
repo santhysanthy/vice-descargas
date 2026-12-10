@@ -1,1 +1,54 @@
-{"partidas":[{"mision":"Pausa para el café","pct":35,"fecha":"2026-12-09T19:55:26Z","auto":false,"autor":"santhysanthy","slot":"SARC0011","zip":"https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6521801.zip","sha":"bd20b936b49d3c8b81a26f170428b4be0815c246607a0397ce26fdfdfd24938c","tam":425408,"foto":"https://github.com/santhysanthy/vice-descargas/releases/download/partidas/foto-b6521801.jpg","publicada":"2026-12-10T21:29:10Z","id":"b6521801","comentario":6521801},{"mision":"Con los pies en la tierra","pct":15,"fecha":"2026-12-07T23:09:14Z","auto":false,"autor":"santhysanthy","slot":"SARC0007","zip":"https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6524611.zip","sha":"0d34aa43cef42157de3e0224c0f38911fc37212fa2fab5c4ff056ab4a7e63877","tam":335323,"foto":null,"publicada":"2026-12-10T21:29:14Z","id":"b6524611","comentario":6524611}],"buzon_hechos":["6521801","6524611"]}
+{
+ "partidas": [
+  {
+   "mision": "Pausa para el café",
+   "pct": 35,
+   "fecha": "2026-12-09T19:55:26Z",
+   "auto": false,
+   "autor": "santhysanthy",
+   "slot": "SARC0011",
+   "zip": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6521801.zip",
+   "sha": "bd20b936b49d3c8b81a26f170428b4be0815c246607a0397ce26fdfdfd24938c",
+   "tam": 425408,
+   "foto": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/foto-b6521801.jpg",
+   "publicada": "2026-12-10T21:29:10Z",
+   "id": "b6521801",
+   "comentario": 6521801
+  },
+  {
+   "mision": "Con los pies en la tierra",
+   "pct": 15,
+   "fecha": "2026-12-07T23:09:14Z",
+   "auto": false,
+   "autor": "santhysanthy",
+   "slot": "SARC0007",
+   "zip": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6524611.zip",
+   "sha": "0d34aa43cef42157de3e0224c0f38911fc37212fa2fab5c4ff056ab4a7e63877",
+   "tam": 335323,
+   "foto": null,
+   "publicada": "2026-12-10T21:29:14Z",
+   "id": "b6524611",
+   "comentario": 6524611
+  },
+  {
+   "mision": "De dudosa procedencia",
+   "pct": 39,
+   "fecha": "2026-12-10T01:05:26Z",
+   "auto": false,
+   "autor": "fextagg",
+   "slot": "SARC0000",
+   "zip": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6524624.zip",
+   "sha": "d586513a56861960dfbab57509e7f14da18b7977e080c020de252a11da44a7ac",
+   "tam": 431442,
+   "foto": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/foto-b6524624.jpg",
+   "publicada": "2026-12-10T21:38:27Z",
+   "id": "b6524624",
+   "comentario": 6524624
+  }
+ ],
+ "buzon_hechos": [
+  "6521801",
+  "6524611",
+  "6524624"
+ ]
+}
