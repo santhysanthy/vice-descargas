@@ -172,6 +172,13 @@
           "tam": 12510935,
           "fecha": "2026-12-10T19:18:35Z",
           "archivo": "motor-vodka-act-20261210191817.zip"
+        },
+        {
+          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/862186684",
+          "sha": "185e5e2f650dacdd6839484752de675b5b1684a5187e3d4deb5033ed6ebd290f",
+          "tam": 12158037,
+          "fecha": "2026-12-10T20:26:07Z",
+          "archivo": "motor-vodka-act-20261210202544.zip"
         }
       ],
       "descripcion": "Fork de larp por skuza: solo NVIDIA RTX, DLSS + generación de fotogramas (también RTX 20/30/40), ultrawide",
