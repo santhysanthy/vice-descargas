@@ -222,7 +222,7 @@
       "tam": 84405287,
       "archivo": "mod-menyoo-dx12-v3-6-85d2e8-20261210143447.zip",
       "fecha": "2026-12-10T14:35:08Z",
-      "descripcion": "Solo versiones larp. F6: menú. Dentro, Online (Co-Op) para crear una sala o unirte con el código de un amigo.",
+      "descripcion": "Solo versiones larp. F6: menú. F4: VPN, tu IP y cómo jugar con amigos (Direct LAN / VPN Host y Nearby LAN Hosts).",
       "ini": [
         {
           "archivo": "menyooStuff/menyooConfig.ini",
@@ -231,7 +231,8 @@
           "valor": "117",
           "si": "118"
         }
-      ]
+      ],
+      "vpn": true
     }
   ]
 }
