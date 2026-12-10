@@ -14,6 +14,21 @@
    "sha": "6e67b0c365f642d60d3c882e37fb516a4d4cffc3785a175ea8baf736f0a0ac9b",
    "tam": 420927,
    "foto": null
+  },
+  {
+   "mision": "Pausa para el café",
+   "pct": 35,
+   "fecha": "2026-12-09T19:55:26Z",
+   "auto": false,
+   "autor": "santhysanthy",
+   "slot": "SARC0011",
+   "zip": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6521801.zip",
+   "sha": "bd20b936b49d3c8b81a26f170428b4be0815c246607a0397ce26fdfdfd24938c",
+   "tam": 425408,
+   "foto": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/foto-b6521801.jpg",
+   "publicada": "2026-12-10T21:29:10Z",
+   "id": "b6521801",
+   "comentario": 6521801
   }
  ],
  "buzon_hechos": [
