@@ -214,7 +214,7 @@
     },
     {
       "id": "menyoo-dx12-v3-6-85d2e8",
-      "nombre": "Online",
+      "nombre": "Online (menú y cooperativo, F6)",
       "destino": "motor",
       "activo": true,
       "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/860781332",
