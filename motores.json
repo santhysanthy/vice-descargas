@@ -157,7 +157,8 @@
           "sha": "802e4b9b06d8a5d76bd0dd6e0c3922d657945f5cd8580713c2ff5853b139c065",
           "tam": 862162,
           "fecha": "2026-12-09T22:13:00Z",
-          "archivo": "motor-vodka-act-20261209221300.zip"
+          "archivo": "motor-vodka-act-20261209221300.zip",
+          "nota": "pipelines precompilados"
         },
         {
           "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/860577170",
@@ -171,21 +172,32 @@
           "sha": "8251330852d5529497dd428fc9d28be8e8d078e9a9ac938d7f6b55dc06624445",
           "tam": 12510935,
           "fecha": "2026-12-10T19:18:35Z",
-          "archivo": "motor-vodka-act-20261210191817.zip"
+          "archivo": "motor-vodka-act-20261210191817.zip",
+          "nota": "VODKA 0.5.1"
         },
         {
           "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/862198895",
           "sha": "9d9bdc74180edcc0b82c834849048828b3d33f1eef75453f073d34537d8741ec",
           "tam": 12538857,
           "fecha": "2026-12-10T20:29:19Z",
-          "archivo": "motor-vodka-act-20261210202901.zip"
+          "archivo": "motor-vodka-act-20261210202901.zip",
+          "nota": "VODKA 0.5.2"
         },
         {
           "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/862208879",
           "sha": "185e5e2f650dacdd6839484752de675b5b1684a5187e3d4deb5033ed6ebd290f",
           "tam": 12158037,
           "fecha": "2026-12-10T20:32:15Z",
-          "archivo": "motor-vodka-act-20261210203210.zip"
+          "archivo": "motor-vodka-act-20261210203210.zip",
+          "nota": "VODKA 0.4.13 (antigua)"
+        },
+        {
+          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/862216655",
+          "sha": "61a9fa20bfbf80fc321ebdf277ccec86c2e8042c2fb088667c9a3dc4f0e3a95c",
+          "tam": 12539009,
+          "fecha": "2026-12-10T20:34:24Z",
+          "archivo": "motor-vodka-act-20261210203417.zip",
+          "nota": "VODKA 0.5.2"
         }
       ],
       "descripcion": "Fork de larp por skuza: solo NVIDIA RTX, DLSS + generación de fotogramas (también RTX 20/30/40), ultrawide",
