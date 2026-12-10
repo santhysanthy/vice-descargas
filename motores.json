@@ -229,7 +229,7 @@
     },
     {
       "id": "menyoo-dx12-v3-6-85d2e8",
-      "nombre": "Online (menú y cooperativo, F6)",
+      "nombre": "Online (menú y cooperativo, F9)",
       "destino": "motor",
       "activo": true,
       "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/860997192",
@@ -237,14 +237,14 @@
       "tam": 85037055,
       "archivo": "mod-menyoo-dx12-v3-6-85d2e8-20261210152635.zip",
       "fecha": "2026-12-10T15:26:56Z",
-      "descripcion": "Solo versiones larp. F6: menú (v3.6.1). F4: VPN, tu IP, «Crear partida» y «Unirme» para jugar con amigos.",
+      "descripcion": "Solo versiones larp. F9: menú (v3.6.1). F6: ir al punto marcado en el mapa. F4: VPN, tu IP, «Crear partida» y «Unirme» para jugar con amigos.",
       "ini": [
         {
           "archivo": "menyooStuff/menyooConfig.ini",
           "seccion": "settings",
           "clave": "open_key",
-          "valor": "117",
-          "si": "118"
+          "valor": "120",
+          "si": "117,118"
         },
         {
           "archivo": "menyooStuff/menyooConfig.ini",
