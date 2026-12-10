@@ -230,6 +230,13 @@
           "clave": "open_key",
           "valor": "117",
           "si": "118"
+        },
+        {
+          "archivo": "menyooStuff/menyooConfig.ini",
+          "seccion": "coop",
+          "clave": "friendly_fire",
+          "valor": "true",
+          "si": "false"
         }
       ],
       "vpn": true
