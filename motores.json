@@ -85,7 +85,7 @@
       "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/845388087",
       "sha": "59bd147300c3d3b7edb7277c7f93412eacdfe1b26ae1eef94e12058027e03775",
       "tam": 133405634,
-      "fecha": "2026-12-09T14:06:24Z",
+      "fecha": "2026-12-10T16:30:35Z",
       "parches": [
         {
           "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/846744649",
@@ -128,6 +128,13 @@
           "tam": 133724737,
           "fecha": "2026-12-09T14:06:24Z",
           "archivo": "motor-larp-act-20261209140604.zip"
+        },
+        {
+          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/861252273",
+          "sha": "c0e73678fb8241a1d9e80ff87984f9f552b1fc1a20b0d07cfee24be9539332a1",
+          "tam": 36567821,
+          "fecha": "2026-12-10T16:30:35Z",
+          "archivo": "motor-larp-act-20261210163014.zip"
         }
       ],
       "acceso": "LARP",
