@@ -29,9 +29,25 @@
    "publicada": "2026-12-10T21:29:10Z",
    "id": "b6521801",
    "comentario": 6521801
+  },
+  {
+   "mision": "Con los pies en la tierra",
+   "pct": 15,
+   "fecha": "2026-12-07T23:09:14Z",
+   "auto": false,
+   "autor": "santhysanthy",
+   "slot": "SARC0007",
+   "zip": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6524611.zip",
+   "sha": "0d34aa43cef42157de3e0224c0f38911fc37212fa2fab5c4ff056ab4a7e63877",
+   "tam": 335323,
+   "foto": null,
+   "publicada": "2026-12-10T21:29:14Z",
+   "id": "b6524611",
+   "comentario": 6524611
   }
  ],
  "buzon_hechos": [
-  "6521801"
+  "6521801",
+  "6524611"
  ]
 }
