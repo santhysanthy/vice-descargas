@@ -269,6 +269,18 @@
         }
       ],
       "vpn": true
+    },
+    {
+      "id": "lucia-mandy",
+      "nombre": "Lucía → Mandy",
+      "descripcion": "Cambia a Lucía por Mandy al empezar la partida. Necesita el M0 Mod Menu activado (su entrenador hace el cambio; en él, Protagonist Swap para volver o elegir otra).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-lucia-mandy-20261210194707.zip",
+      "sha": "35201d2fc8314fbfb3516b11b6df88a1252626f4a07a724f105473b3755d669d",
+      "tam": 512,
+      "fecha": "2026-12-10T19:47:21Z",
+      "archivo": "mod-lucia-mandy-20261210194707.zip"
     }
   ]
 }
