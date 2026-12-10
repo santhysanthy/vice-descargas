@@ -7,6 +7,10 @@ on:
   schedule:
     - cron: '*/5 * * * *'
   workflow_dispatch:
+    inputs:
+      reintentar:
+        description: 'Volver a mirar todas las del buzon que no estan en la lista'
+        default: '0'
 permissions:
   contents: write
   issues: write
@@ -28,3 +32,4 @@ jobs:
         run: python3 .github/partidas.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REINTENTAR: ${{ github.event.inputs.reintentar }}
