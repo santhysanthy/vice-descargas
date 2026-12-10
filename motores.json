@@ -88,49 +88,49 @@
       "fecha": "2026-12-10T16:30:35Z",
       "parches": [
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/846744649",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-larp-act-20261207175525.zip",
           "sha": "79198d3a8bedca804f9bbe9a18ab5bdf3c866f5b04e851ac7574b53b22d0dc94",
           "tam": 133616500,
           "fecha": "2026-12-07T17:55:45Z",
           "archivo": "motor-larp-act-20261207175525.zip"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/847682686",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-larp-act-20261207223949.zip",
           "sha": "79198d3a8bedca804f9bbe9a18ab5bdf3c866f5b04e851ac7574b53b22d0dc94",
           "tam": 133616500,
           "fecha": "2026-12-07T22:40:07Z",
           "archivo": "motor-larp-act-20261207223949.zip"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/847726937",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-larp-act-20261207225413.zip",
           "sha": "6385ea1952892bdc8b5f379cdaee45111c5223984771eb434607932d516d53dd",
           "tam": 133416146,
           "fecha": "2026-12-07T22:54:32Z",
           "archivo": "motor-larp-act-20261207225413.zip"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/847747592",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-larp-act-20261207230034.zip",
           "sha": "79198d3a8bedca804f9bbe9a18ab5bdf3c866f5b04e851ac7574b53b22d0dc94",
           "tam": 133616500,
           "fecha": "2026-12-07T23:01:00Z",
           "archivo": "motor-larp-act-20261207230034.zip"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/851022780",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-larp-act-20261208152145.zip",
           "sha": "6b607fc3550887481aa7b770af12c8899ccf136bcb33496a4063200e089ee1ca",
           "tam": 133603950,
           "fecha": "2026-12-08T15:22:05Z",
           "archivo": "motor-larp-act-20261208152145.zip"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/855653949",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-larp-act-20261209140604.zip",
           "sha": "c046fa9dfc7af2538d168b71fdabc1ad179298e3036e8e20cc43143248b19cec",
           "tam": 133724737,
           "fecha": "2026-12-09T14:06:24Z",
           "archivo": "motor-larp-act-20261209140604.zip"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/861252273",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-larp-act-20261210163014.zip",
           "sha": "c0e73678fb8241a1d9e80ff87984f9f552b1fc1a20b0d07cfee24be9539332a1",
           "tam": 36567821,
           "fecha": "2026-12-10T16:30:35Z",
@@ -153,7 +153,7 @@
       "fecha": "2026-12-10T13:44:13Z",
       "parches": [
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/857495256",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-vodka-act-20261209221300.zip",
           "sha": "802e4b9b06d8a5d76bd0dd6e0c3922d657945f5cd8580713c2ff5853b139c065",
           "tam": 862162,
           "fecha": "2026-12-09T22:13:00Z",
@@ -161,14 +161,14 @@
           "nota": "pipelines precompilados"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/860577170",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-vodka-act-20261210134407.zip",
           "sha": "e5606b49b1ae2aa80090267215222ded38624f0cd46076942f11aee5a44f1dd8",
           "tam": 16922502,
           "fecha": "2026-12-10T13:44:13Z",
           "archivo": "motor-vodka-act-20261210134407.zip"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/861923150",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-vodka-act-20261210191817.zip",
           "sha": "8251330852d5529497dd428fc9d28be8e8d078e9a9ac938d7f6b55dc06624445",
           "tam": 12510935,
           "fecha": "2026-12-10T19:18:35Z",
@@ -176,7 +176,7 @@
           "nota": "VODKA 0.5.1"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/862198895",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-vodka-act-20261210202901.zip",
           "sha": "9d9bdc74180edcc0b82c834849048828b3d33f1eef75453f073d34537d8741ec",
           "tam": 12538857,
           "fecha": "2026-12-10T20:29:19Z",
@@ -184,7 +184,7 @@
           "nota": "VODKA 0.5.2"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/862208879",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-vodka-act-20261210203210.zip",
           "sha": "185e5e2f650dacdd6839484752de675b5b1684a5187e3d4deb5033ed6ebd290f",
           "tam": 12158037,
           "fecha": "2026-12-10T20:32:15Z",
@@ -192,7 +192,7 @@
           "nota": "VODKA 0.4.13 (antigua)"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/862216655",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-vodka-act-20261210203417.zip",
           "sha": "61a9fa20bfbf80fc321ebdf277ccec86c2e8042c2fb088667c9a3dc4f0e3a95c",
           "tam": 12539009,
           "fecha": "2026-12-10T20:34:24Z",
@@ -200,7 +200,7 @@
           "nota": "VODKA 0.5.2"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/862284125",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-vodka-act-20261210205316.zip",
           "sha": "405005a0161048ab90e6c7d5a6b568225d493f80cd37a868a7787bcfd242db05",
           "tam": 12157675,
           "fecha": "2026-12-10T20:53:22Z",
@@ -208,7 +208,7 @@
           "nota": "VODKA 0.4.13 (antigua)"
         },
         {
-          "url": "https://api.github.com/repos/santhysanthy/vice-descargas/releases/assets/862287602",
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-vodka-act-20261210205418.zip",
           "sha": "bbb0984cf3d7c9036c0dc13b3bb739f7f7f966327ed2301cb7b4d4082c66fb13",
           "tam": 85589654,
           "fecha": "2026-12-10T20:54:29Z",
