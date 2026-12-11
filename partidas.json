@@ -59,12 +59,28 @@
    "publicada": "2026-12-11T00:32:29Z",
    "id": "b6524834",
    "comentario": 6524834
+  },
+  {
+   "mision": "Hora de salida",
+   "pct": 39,
+   "fecha": "2026-12-11T00:45:51Z",
+   "auto": true,
+   "autor": "santhysanthy",
+   "slot": "SARC0015",
+   "zip": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6524858.zip",
+   "sha": "10e96c55c5f9828afad3de3aecd7b77e6058c07b4db5047b43ff1eff25a275f4",
+   "tam": 422793,
+   "foto": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/foto-b6524858.jpg",
+   "publicada": "2026-12-11T01:09:24Z",
+   "id": "b6524858",
+   "comentario": 6524858
   }
  ],
  "buzon_hechos": [
   "6521801",
   "6524611",
   "6524624",
-  "6524834"
+  "6524834",
+  "6524858"
  ]
 }
