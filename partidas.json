@@ -44,11 +44,27 @@
    "publicada": "2026-12-10T21:38:27Z",
    "id": "b6524624",
    "comentario": 6524624
+  },
+  {
+   "mision": "Acelera, ataca y atraca",
+   "pct": 38,
+   "fecha": "2026-12-11T00:29:05Z",
+   "auto": true,
+   "autor": "santhysanthy",
+   "slot": "SARC0015",
+   "zip": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6524834.zip",
+   "sha": "8738146bdad21fc786ccd39c15276d2dc07be83a592d4aee23d1b61f497532e7",
+   "tam": 439294,
+   "foto": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/foto-b6524834.jpg",
+   "publicada": "2026-12-11T00:32:29Z",
+   "id": "b6524834",
+   "comentario": 6524834
   }
  ],
  "buzon_hechos": [
   "6521801",
   "6524611",
-  "6524624"
+  "6524624",
+  "6524834"
  ]
 }
