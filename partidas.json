@@ -89,6 +89,21 @@
    "publicada": "2026-12-11T01:09:29Z",
    "id": "b6524885",
    "comentario": 6524885
+  },
+  {
+   "mision": "De dudosa procedencia",
+   "pct": 41,
+   "fecha": "2026-12-11T12:49:10Z",
+   "auto": false,
+   "autor": "bryancolombi",
+   "slot": "SARC0001",
+   "zip": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6527078.zip",
+   "sha": "8e19b397ce76061593495f54ebff0b99de423de9acf716fcb3ac3561b35a1995",
+   "tam": 456874,
+   "foto": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/foto-b6527078.jpg",
+   "publicada": "2026-12-11T19:40:48Z",
+   "id": "b6527078",
+   "comentario": 6527078
   }
  ],
  "buzon_hechos": [
@@ -97,6 +112,7 @@
   "6524624",
   "6524834",
   "6524858",
-  "6524885"
+  "6524885",
+  "6527078"
  ]
 }
