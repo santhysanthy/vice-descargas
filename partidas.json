@@ -74,6 +74,21 @@
    "publicada": "2026-12-11T01:09:24Z",
    "id": "b6524858",
    "comentario": 6524858
+  },
+  {
+   "mision": "Bienvenidos a Vice City",
+   "pct": 39,
+   "fecha": "2026-12-11T01:07:54Z",
+   "auto": false,
+   "autor": "santhysanthy",
+   "slot": "SARC0012",
+   "zip": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6524885.zip",
+   "sha": "5fa189c710b0c6c7144ef23b93472518bd067dd26797344fb2b1800c690f215b",
+   "tam": 434591,
+   "foto": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/foto-b6524885.jpg",
+   "publicada": "2026-12-11T01:09:29Z",
+   "id": "b6524885",
+   "comentario": 6524885
   }
  ],
  "buzon_hechos": [
@@ -81,6 +96,7 @@
   "6524611",
   "6524624",
   "6524834",
-  "6524858"
+  "6524858",
+  "6524885"
  ]
 }
