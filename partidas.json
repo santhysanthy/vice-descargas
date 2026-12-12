@@ -104,6 +104,21 @@
    "publicada": "2026-12-11T19:40:48Z",
    "id": "b6527078",
    "comentario": 6527078
+  },
+  {
+   "mision": "A elección del repartidor",
+   "pct": 41,
+   "fecha": "2026-12-11T19:15:29Z",
+   "auto": true,
+   "autor": "santhysanthy",
+   "slot": "SARC0015",
+   "zip": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6527171.zip",
+   "sha": "bb44fd19a75e020c43e1b237c100eba92bf5d49e7679a0038898c518b5ab9c66",
+   "tam": 443975,
+   "foto": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/foto-b6527171.jpg",
+   "publicada": "2026-12-12T07:53:40Z",
+   "id": "b6527171",
+   "comentario": 6527171
   }
  ],
  "buzon_hechos": [
@@ -113,6 +128,7 @@
   "6524834",
   "6524858",
   "6524885",
-  "6527078"
+  "6527078",
+  "6527171"
  ]
 }
